@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Achyuth — CV</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #ffffff;
+    padding: 0.6in;
+    margin: 0;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 8.5in;
+    margin: 0 auto;
+  }
+
+  /* === HEADER === */
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+    line-height: 1.1;
+  }
+
+  .header-gradient {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187, 74%, 32%), hsl(270, 70%, 45%));
+    margin-bottom: 10px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: #555;
+  }
+
+  .contact-row a {
+    color: #555;
+    text-decoration: none;
+  }
+
+  /* === SECTIONS === */
+  .section {
+    margin-bottom: 18px;
+  }
+
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: hsl(187, 74%, 32%);
+    border-bottom: 1.5px solid #e2e2e2;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  .summary-text {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #2f2f2f;
+  }
+
+  a {
+    white-space: nowrap;
+  }
+
+  /* === CORE COMPETENCIES === */
+  .competencies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .competency-tag {
+    font-size: 10px;
+    font-weight: 500;
+    color: hsl(187, 74%, 28%);
+    background: hsl(187, 40%, 95%);
+    padding: 4px 10px;
+    border-radius: 3px;
+    border: 1px solid hsl(187, 40%, 88%);
+  }
+
+  /* === WORK EXPERIENCE === */
+  .job {
+    margin-bottom: 14px;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+
+  .job-company {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .job-period {
+    font-size: 10.5px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  .job-role {
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+  }
+
+  .job-location {
+    font-size: 10px;
+    color: #888;
+  }
+
+  .job ul {
+    padding-left: 18px;
+    margin: 6px 0 0 0;
+  }
+
+  .job ul li {
+    margin-bottom: 4px;
+    line-height: 1.5;
+  }
+
+  /* === EDUCATION === */
+  .edu-item {
+    margin-bottom: 10px;
+  }
+
+  .edu-degree {
+    font-weight: 600;
+    color: #333;
+  }
+
+  .edu-school {
+    color: hsl(270, 70%, 45%);
+    font-weight: 500;
+  }
+
+  .edu-year {
+    color: #777;
+    font-size: 10px;
+  }
+
+  /* === SKILLS === */
+  .skills-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+  }
+
+  .skill-category {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 2px;
+  }
+
+  .skill-items {
+    color: #555;
+    font-size: 10.5px;
+    line-height: 1.4;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Krishna Achyuth</h1>
+    <div class="header-gradient"></div>
+    <div class="contact-row">
+      <span>San Ramon, CA</span>
+      <span>kachyuth06@gmail.com</span>
+      <span><a href="https://linkedin.com/in/krishna-achyuth">linkedin.com/in/krishna-achyuth</a></span>
+      <span><a href="https://iamkach.github.io">iamkach.github.io</a></span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">
+      Senior Software Engineer with 8 years architecting platform infrastructure and SRE practices for distributed systems at scale. Specialized in building reliable, observable systems: designed observability stacks, CI/CD pipelines, and microservices architectures handling millions in daily financial transactions. At Capital One, improved system availability 30% and reduced manual operations 40% through SRE-first reliability practices, incident management, and cross-functional collaboration. AWS-certified with hands-on experience in cloud-native services, event-driven architecture, and regulated environments. Ready to drive platform reliability and SRE adoption in healthcare infrastructure.
+    </div>
+  </div>
+
+  <!-- CORE COMPETENCIES -->
+  <div class="section">
+    <div class="section-title">Core Competencies</div>
+    <div class="competencies-grid">
+      <span class="competency-tag">Platform Infrastructure</span>
+      <span class="competency-tag">Site Reliability Engineering</span>
+      <span class="competency-tag">AWS & Cloud-Native</span>
+      <span class="competency-tag">CI/CD Pipelines (Jenkins)</span>
+      <span class="competency-tag">Observability & Monitoring</span>
+      <span class="competency-tag">Incident Management</span>
+      <span class="competency-tag">Microservices Architecture</span>
+      <span class="competency-tag">Reliability & SLOs</span>
+    </div>
+  </div>
+
+  <!-- WORK EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Work Experience</div>
+
+    <!-- Capital One - Senior 1 -->
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-company">Capital One</div>
+          <div class="job-location">McLean, VA</div>
+        </div>
+        <div class="job-period">2025–Present</div>
+      </div>
+      <div class="job-role">Senior Software Engineer / Card Tech</div>
+      <ul>
+        <li>Architected scalable, compliant systems handling millions in transaction volume for payment recovery solutions</li>
+        <li>Built observability and monitoring infrastructure to ensure financial system reliability in mission-critical environment</li>
+        <li>Implemented resilience frameworks and automated remediation to reduce mean time to recovery (MTTR)</li>
+      </ul>
+    </div>
+
+    <!-- Capital One - Engineer 2 -->
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-company">Capital One</div>
+          <div class="job-location">McLean, VA</div>
+        </div>
+        <div class="job-period">2023–2024</div>
+      </div>
+      <div class="job-role">Software Engineer / FS Tech — Reliability Platform Lead</div>
+      <ul>
+        <li>Led end-to-end development of full-stack reliability platforms; designed observability stack with metrics, alerting, and SLO-based dashboards</li>
+        <li>Improved system availability 30% and reduced manual operations 40% through automated runbooks and incident response optimization</li>
+        <li>Implemented SRE best practices: SLI/SLO definition, incident severity taxonomy, blameless postmortems across 3+ teams</li>
+        <li>Strengthened cross-business data access controls in highly regulated AWS environments; led reliability culture shift</li>
+      </ul>
+    </div>
+
+    <!-- Dell -->
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-company">Dell Technologies</div>
+          <div class="job-location">Austin, TX</div>
+        </div>
+        <div class="job-period">2021–2023</div>
+      </div>
+      <div class="job-role">Software Engineer / Global Middleware Servicing</div>
+      <ul>
+        <li>Built event-driven, microservices-based middleware leveraging Kafka, RabbitMQ, REST/SOAP APIs; unified SAP, warehouses, and business applications</li>
+        <li>Designed CI/CD pipelines and deployment automation to enable rapid iteration and reliability across global systems</li>
+        <li>Improved system reliability and efficiency 50%; reduced deployment risk and accelerated release cadence</li>
+      </ul>
+    </div>
+
+    <!-- Softqlud -->
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-company">Softqlud Infotech Solutions</div>
+          <div class="job-location">Hyderabad, India</div>
+        </div>
+        <div class="job-period">2017–2020</div>
+      </div>
+      <div class="job-role">Associate Software Engineer</div>
+      <ul>
+        <li>Led migration of legacy systems to cloud-based microservices architecture; reduced deployment downtime to 2% during transition</li>
+        <li>Built CI/CD pipelines with Jenkins and GitHub; achieved 30% efficiency gains and improved system availability</li>
+        <li>Analyzed migration risks and documented legacy code, driving stakeholder alignment on technical direction</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-item">
+      <div class="edu-degree">MS Computer Science</div>
+      <div class="edu-school">Texas A&M University</div>
+      <div class="edu-year">2021–2022</div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section">
+    <div class="section-title">Certifications</div>
+    <div class="edu-item">
+      <div class="edu-degree">AWS Certified Solutions Architect – Associate</div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-list">
+      <div>
+        <div class="skill-category">Languages & Core</div>
+        <div class="skill-items">Java, Spring Boot, Microservices, Distributed Systems</div>
+      </div>
+      <div>
+        <div class="skill-category">Cloud & Infrastructure</div>
+        <div class="skill-items">AWS, CI/CD (Jenkins, GitHub), Cloud-Native Services</div>
+      </div>
+      <div>
+        <div class="skill-category">Event-Driven & APIs</div>
+        <div class="skill-items">Kafka, RabbitMQ, REST/SOAP, Event-Driven Architecture</div>
+      </div>
+      <div>
+        <div class="skill-category">Frontend & Tools</div>
+        <div class="skill-items">Angular, PWAs, Electron, Progressive Web Applications</div>
+      </div>
+      <div>
+        <div class="skill-category">Reliability & Observability</div>
+        <div class="skill-items">SRE Practices, Monitoring, Incident Management, SLOs, Resilience Engineering</div>
+      </div>
+      <div>
+        <div class="skill-category">Domains</div>
+        <div class="skill-items">Financial Systems, Regulated Environments, Real-Time Processing</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

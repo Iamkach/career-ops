@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Achyuth — CV</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #ffffff;
+    padding: 0;
+    margin: 0;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 0.6in;
+    background: white;
+  }
+
+  .header {
+    margin-bottom: 18px;
+  }
+
+  .header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a2e;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+    line-height: 1.1;
+  }
+
+  .header-gradient {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187, 74%, 32%), hsl(270, 70%, 45%));
+    border-radius: 1px;
+    margin-bottom: 8px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+    color: #555;
+  }
+
+  .contact-row a {
+    color: #555;
+    text-decoration: none;
+  }
+
+  .section {
+    margin-bottom: 14px;
+  }
+
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: hsl(187, 74%, 32%);
+    border-bottom: 1px solid #e2e2e2;
+    padding-bottom: 3px;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .summary-text {
+    font-size: 10.5px;
+    line-height: 1.6;
+    color: #2f2f2f;
+    margin-bottom: 8px;
+  }
+
+  .competencies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  .competency-tag {
+    background: hsl(187, 74%, 95%);
+    color: hsl(187, 74%, 32%);
+    padding: 3px 7px;
+    border-radius: 3px;
+    font-size: 9.5px;
+    font-weight: 500;
+    white-space: nowrap;
+    border: 0.5px solid hsl(187, 74%, 85%);
+  }
+
+  .job-entry {
+    margin-bottom: 10px;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2px;
+  }
+
+  .company-role {
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+    font-size: 10.5px;
+  }
+
+  .job-dates {
+    font-size: 9.5px;
+    color: #666;
+    font-style: italic;
+  }
+
+  .job-bullets {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 4px;
+  }
+
+  .job-bullets li {
+    margin-bottom: 3px;
+    font-size: 10px;
+    line-height: 1.4;
+    padding-left: 10px;
+    position: relative;
+  }
+
+  .job-bullets li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: hsl(187, 74%, 32%);
+  }
+
+  .education-entry {
+    margin-bottom: 6px;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .education-degree {
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 10px;
+  }
+
+  .skill-category {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .skill-category-title {
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+    margin-bottom: 2px;
+  }
+
+  .skill-category-content {
+    color: #555;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Krishna Achyuth</h1>
+    <div class="header-gradient"></div>
+    <div class="contact-row">
+      <span><strong>Email:</strong> kachyuth06@gmail.com</span>
+      <span><strong>Phone:</strong> +1-361-228-1825</span>
+      <span><strong>LinkedIn:</strong> linkedin.com/in/krishna-achyuth</span>
+      <span><strong>Portfolio:</strong> iamkach.github.io</span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">
+      Senior backend architect specializing in <strong>async event-driven systems</strong> and <strong>high-throughput distributed architecture</strong>. 8+ years designing scalable microservices at Capital One and Dell, with expertise in real-time data processing, multi-tenant systems, and API integrations. Proven track record optimizing async/concurrency patterns to improve throughput 30% while supporting 10M+ customers. Node.js and Google Cloud learner; strong fundamentals in distributed systems transfer across tech stacks. Team leader who mentors engineers and raises engineering standards.
+    </div>
+  </div>
+
+  <!-- CORE COMPETENCIES -->
+  <div class="section">
+    <div class="section-title">Core Competencies</div>
+    <div class="competencies-grid">
+      <span class="competency-tag">Async/Event-Driven Architecture</span>
+      <span class="competency-tag">Distributed Systems Design</span>
+      <span class="competency-tag">High-Throughput APIs</span>
+      <span class="competency-tag">Real-Time Data Processing</span>
+      <span class="competency-tag">Multi-Tenant Scalability</span>
+      <span class="competency-tag">Database Optimization</span>
+      <span class="competency-tag">Microservices Architecture</span>
+      <span class="competency-tag">Concurrency Control</span>
+    </div>
+  </div>
+
+  <!-- WORK EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Work Experience</div>
+
+    <!-- Capital One -->
+    <div class="job-entry">
+      <div class="job-header">
+        <span class="company-role">Senior Software Engineer — Capital One, Plano TX</span>
+        <span class="job-dates">Sept 2023 – Present</span>
+      </div>
+      <ul class="job-bullets">
+        <li><strong>Async throughput optimization:</strong> Boosted async processing throughput 30% by implementing multi-threading, concurrency controls, and app-level caching for bulk request handling — directly improving real-time processing across 10M+ customer accounts.</li>
+        <li><strong>Event-driven microservices:</strong> Designed Python-based Workflow Services for contract creation and payment enrollments; leveraged async patterns to enable automated processing for large customer cohorts with minimal latency.</li>
+        <li><strong>Distributed systems architecture:</strong> Improved credit collections architecture using Gen AI decision models; orchestrated zero-downtime migration of 10M+ DFS customer accounts while preserving existing offers and financial health metrics.</li>
+        <li><strong>Team leadership:</strong> Led 6-engineer teams in low-level design (LLD) sessions and delivery of Domain-Driven Design microservices aligned to business domains. Mentored junior engineers on async best practices and concurrency patterns.</li>
+        <li>Designed Application Support Utility Service—strategic SRE automation leveraging Java, AWS SDK, async patterns—reducing manual ops by 50% and cutting MTTR across runbook-driven incidents.</li>
+      </ul>
+    </div>
+
+    <!-- Dell Technologies -->
+    <div class="job-entry">
+      <div class="job-header">
+        <span class="company-role">Principal Software Engineer — Dell Technologies, Austin TX</span>
+        <span class="job-dates">Oct 2021 – Sept 2023</span>
+      </div>
+      <ul class="job-bullets">
+        <li><strong>Event-driven microservices:</strong> Architected event-driven microservices using RabbitMQ and Kafka, improving data flow efficiency and response times by 25% across enterprise clients — demonstrating real-time processing at scale.</li>
+        <li><strong>Database optimization:</strong> Optimized PostgreSQL and Oracle database schemas supporting real-time data sync with SAP; reduced data inconsistencies by 15% during high-volume operations through index tuning and query optimization.</li>
+        <li><strong>Scalability & integration:</strong> Built seamless API integrations between business-critical systems via SAP middleware; improved cross-system data consistency and resilience by 25% through async event handling.</li>
+        <li><strong>Legacy modernization:</strong> Re-architected legacy workflows and introduced asynchronous processing pipelines, boosting global operational efficiency by 50% and enabling distributed team coordination.</li>
+        <li>Elevated cloud infrastructure on PCF/CloudFoundry, strengthening distributed architecture reliability and enabling global-scale deployment. Mentored 3+ junior engineers on microservices best practices.</li>
+      </ul>
+    </div>
+
+    <!-- Softqlud -->
+    <div class="job-entry">
+      <div class="job-header">
+        <span class="company-role">Associate Software Engineer — Softqlud Infotech, Hyderabad India</span>
+        <span class="job-dates">May 2017 – Oct 2020</span>
+      </div>
+      <ul class="job-bullets">
+        <li><strong>Legacy-to-microservices migration:</strong> Led migration for banking client using Java and Spring Boot; improved system performance by 25% and reduced critical downtime below 2% through careful async design.</li>
+        <li><strong>CI/CD pipelines:</strong> Implemented CI/CD pipelines with Jenkins and GitHub, cutting deployment times by 30% and improving cross-team release collaboration.</li>
+        <li><strong>Database design:</strong> Designed and tuned database schemas for core banking systems, improving data retrieval performance by 20% and eliminating high-volume bottlenecks.</li>
+        <li>Applied Test-Driven Development across migration workstreams, significantly reducing post-release defects and accelerating QA cycles.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="education-entry">
+      <span class="education-degree">MS Computer Science</span> — Texas A&M University, Kingsville (2021-2022)
+    </div>
+    <div class="education-entry">
+      <span class="education-degree">B.Tech Computer Science Engineering</span> — JNTU, Hyderabad India (2013-2017)
+    </div>
+  </div>
+
+  <!-- TECHNICAL SKILLS -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <div class="skill-category-title">Languages & Frameworks</div>
+        <div class="skill-category-content">Java, Python, JavaScript, Spring Boot, microservices patterns, async/await</div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">Cloud & Infrastructure</div>
+        <div class="skill-category-content">AWS (Lambda, SQS, DynamoDB, EC2), Google Cloud (learnable), Docker, Kubernetes, CI/CD</div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">Messaging & Integration</div>
+        <div class="skill-category-content">Kafka, RabbitMQ, RESTful APIs, event-driven architecture, SAP middleware, OAuth2</div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">Databases</div>
+        <div class="skill-category-content">PostgreSQL, MySQL, MongoDB, Oracle DB, database optimization, concurrency control</div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">Tools & Practices</div>
+        <div class="skill-category-content">Git, GitHub, Agile/Scrum, Domain-Driven Design, Test-Driven Development, distributed systems</div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">AI/ML & Emerging Tech</div>
+        <div class="skill-category-content">Generative AI, decision models, LLM integration, agentic AI patterns</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

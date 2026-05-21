@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Achyuth — CV</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #ffffff;
+    padding: 0;
+    margin: 0;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 0.6in;
+  }
+
+  /* === HEADER === */
+  .header {
+    margin-bottom: 12px;
+  }
+
+  .header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+  }
+
+  .header-gradient {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187, 74%, 32%), hsl(270, 70%, 45%));
+    margin-bottom: 8px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 10px;
+  }
+
+  .contact-row span {
+    display: inline;
+  }
+
+  /* === SECTIONS === */
+  .section {
+    margin-bottom: 10px;
+  }
+
+  .section h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: hsl(187,74%,32%);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 3px;
+  }
+
+  .summary-text {
+    font-size: 11px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    color: #1a1a2e;
+  }
+
+  /* === COMPETENCIES === */
+  .competencies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  .competency-tag {
+    display: inline-block;
+    background: hsl(187, 74%, 92%);
+    color: hsl(187, 74%, 32%);
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  /* === EXPERIENCE === */
+  .job {
+    margin-bottom: 8px;
+    page-break-inside: avoid;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2px;
+  }
+
+  .job-title {
+    font-weight: 700;
+    color: #1a1a2e;
+  }
+
+  .company-name {
+    color: hsl(270, 70%, 45%);
+    font-weight: 600;
+  }
+
+  .job-date {
+    font-size: 10px;
+    color: #666;
+  }
+
+  .job-bullets {
+    margin-left: 0;
+    padding-left: 0;
+    font-size: 10.5px;
+    line-height: 1.4;
+    margin-bottom: 4px;
+  }
+
+  .job-bullets li {
+    margin-left: 16px;
+    margin-bottom: 2px;
+    list-style: disc;
+  }
+
+  /* === SKILLS GRID === */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .skill-category {
+    margin-bottom: 2px;
+  }
+
+  .skill-category strong {
+    font-weight: 700;
+    color: hsl(270, 70%, 45%);
+  }
+
+  /* === EDUCATION === */
+  .edu-entry {
+    margin-bottom: 4px;
+  }
+
+  .edu-degree {
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .edu-school {
+    font-size: 10px;
+    color: #666;
+  }
+
+  @media print {
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    .page {
+      max-width: 100%;
+      padding: 0.6in;
+      margin: 0;
+      page-break-after: always;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Krishna Achyuth</h1>
+    <div class="header-gradient"></div>
+    <div class="contact-row">
+      <span>kachyuth06@gmail.com</span>
+      <span>•</span>
+      <span>(361) 228-1825</span>
+      <span>•</span>
+      <span>linkedin.com/in/krishna-achyuth</span>
+      <span>•</span>
+      <span>iamkach.github.io</span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Full-stack systems engineer with 8+ years shipping production platforms at Capital One and Dell. Expert in Python, Java, async architectures, and Kubernetes. Recently designed LLM decision-model infrastructure (10M+ customer accounts) and Gen AI decision-routing workflows. Builder of infrastructure others depend on: high agency, deep ownership, proven mentorship track record. Hands-on with distributed systems, event-driven microservices, data pipeline orchestration, and production reliability.
+    </p>
+  </div>
+
+  <!-- CORE COMPETENCIES -->
+  <div class="section">
+    <h2>Core Competencies</h2>
+    <div class="competencies">
+      <span class="competency-tag">Async Python</span>
+      <span class="competency-tag">Event-Driven Systems</span>
+      <span class="competency-tag">Distributed Systems</span>
+      <span class="competency-tag">Microservices Architecture</span>
+      <span class="competency-tag">Gen AI Integration</span>
+      <span class="competency-tag">Data Pipeline Orchestration</span>
+      <span class="competency-tag">AWS/GCP Cloud</span>
+      <span class="competency-tag">Kafka & RabbitMQ</span>
+    </div>
+  </div>
+
+  <!-- WORK EXPERIENCE -->
+  <div class="section">
+    <h2>Work Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <span><span class="company-name">Capital One</span> — <span class="job-title">Senior Software Engineer</span></span>
+        <span class="job-date">Sept 2023 – Present</span>
+      </div>
+      <ul class="job-bullets">
+        <li>Architected Gen AI decision models predicting account delinquency and resolving delinquent accounts for 10M+ customer accounts. Designed model evaluation framework and decision-routing service in Python. Executed zero-downtime migration preserving existing customer offers and financial health metrics.</li>
+        <li>Led Application Support Utility Service — SRE automation initiative leveraging Java and AWS SDK. Designed async message queue pattern (SQS + SNS) for parallelized incident handling. Reduced manual operational tasks by 50%; halved mean-time-to-resolution across incident types.</li>
+        <li>Designed Python workflow orchestration service for contract creation and payment enrollment processing. Built multi-stage pipeline with state management, error recovery, and audit trails. Automated processing for 100K+ monthly customer cohorts.</li>
+        <li>Boosted async processing throughput by 30% through multi-threading, concurrency controls, and app-level caching for bulk request handling.</li>
+        <li>Led team of 6 engineers in low-level design (LLD) sessions defining Domain-Driven Design microservices aligned to business domains. Mentored junior engineers on async patterns, distributed systems, and production reliability practices.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span><span class="company-name">Dell Technologies</span> — <span class="job-title">Principal Software Engineer</span></span>
+        <span class="job-date">Oct 2021 – Sept 2023</span>
+      </div>
+      <ul class="job-bullets">
+        <li>Architected event-driven microservices using Kafka and RabbitMQ. Designed event topology for real-time data sync across enterprise clients. Improved data flow efficiency by 25% and response times across distributed systems.</li>
+        <li>Re-architected legacy enterprise workflows as asynchronous processing pipelines. Improved global operational efficiency by 50% through elimination of synchronous bottlenecks and introduction of resilient async patterns.</li>
+        <li>Built seamless API integrations between business-critical enterprise systems via SAP middleware. Designed multi-tenant API layer. Improved cross-system data consistency and resilience by 25% during high-volume operations.</li>
+        <li>Optimized PostgreSQL and Oracle database schemas supporting real-time data sync with SAP. Reduced data inconsistencies by 15% during high-volume operations. Tuned for concurrent write handling and high-throughput workloads.</li>
+        <li>Elevated cloud infrastructure on PCF/CloudFoundry. Strengthened distributed architecture reliability and enabled global-scale deployment across 5+ enterprise clients. Mentored 3+ junior engineers on microservices best practices.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span><span class="company-name">Softqlud Infotech Solutions</span> — <span class="job-title">Associate Software Engineer</span></span>
+        <span class="job-date">May 2017 – Oct 2020</span>
+      </div>
+      <ul class="job-bullets">
+        <li>Led legacy-to-microservices migration for banking client using Java and Spring Boot. Improved system performance by 25%; reduced critical downtime below 2% during transition.</li>
+        <li>Implemented CI/CD pipelines with Jenkins and GitHub, cutting deployment times by 30% and improving cross-team release collaboration by 15%.</li>
+        <li>Applied Test-Driven Development across migration workstreams, significantly reducing post-release defects and accelerating QA cycles.</li>
+        <li>Designed and tuned database schemas for core banking systems. Improved data retrieval performance by 20%; eliminated high-volume bottlenecks.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <h2>Education</h2>
+    <div class="edu-entry">
+      <div class="edu-degree">MS Computer Science</div>
+      <div class="edu-school">Texas A&M University – Kingsville (2021-2022)</div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-degree">B.Tech Computer Science Engineering</div>
+      <div class="edu-school">Jawaharlal Nehru Technological University – Hyderabad, India (2013-2017)</div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category"><strong>Languages:</strong> Java, Python, JavaScript, TypeScript</div>
+      <div class="skill-category"><strong>Frameworks:</strong> Spring Boot, React.js, Angular, Node.js</div>
+      <div class="skill-category"><strong>Cloud & DevOps:</strong> AWS (Lambda, S3, SQS, EC2, DynamoDB), GCP, Docker, Kubernetes, PCF</div>
+      <div class="skill-category"><strong>Messaging:</strong> Apache Kafka, RabbitMQ, AWS SNS/SQS, Event-Driven Architecture</div>
+      <div class="skill-category"><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB, Oracle, DynamoDB</div>
+      <div class="skill-category"><strong>Integration & APIs:</strong> REST, SOAP, OAuth2, JWT, SAP Middleware, API Gateway</div>
+      <div class="skill-category"><strong>Practices:</strong> CI/CD (Jenkins), Git, TDD, Agile/Scrum, Domain-Driven Design, Microservices</div>
+      <div class="skill-category"><strong>Specializations:</strong> Async Python, Distributed Systems, Gen AI Integration, LLM Workflows, Data Pipelines</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

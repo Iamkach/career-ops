@@ -1,0 +1,19 @@
+BATCH: top-100-evaluation
+DATE: 2026-05-12
+TOTAL_URLS: 100
+WORKERS: 4
+STATUS: in-progress
+
+WORKER ASSIGNMENTS:
+Agent 1: URLs 1-25   (Nango → TENEX.AI Staff)
+Agent 2: URLs 26-50  (Vanta → Samsara Route Planning)
+Agent 3: URLs 51-75  (EarnIn Senior Staff → Anthropic Software Engineer, Desktop)
+Agent 4: URLs 76-100 (Anthropic Human Data Interface → Glean Lead Software Engineer)
+
+OUTPUT STRUCTURE:
+- reports/{###}-{company-slug}-{YYYY-MM-DD}.md (one per evaluation)
+- batch/tracker-additions/{num}-{company-slug}.tsv (one per evaluation)
+- Final merge: node merge-tracker.mjs
+
+COMPLETION:
+Merge tracker → pipeline.md update → summary report

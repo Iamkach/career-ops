@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Achyuth — CV</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin-ext.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin-ext.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #ffffff;
+    padding: 0;
+    margin: 0;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 0.6in;
+  }
+
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a2e;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+    line-height: 1.1;
+  }
+
+  .header-gradient {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187, 74%, 32%), hsl(270, 70%, 45%));
+    border-radius: 1px;
+    margin-bottom: 10px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: #555;
+  }
+
+  .contact-row a {
+    color: #555;
+    text-decoration: none;
+  }
+
+  .contact-row .separator {
+    color: #ccc;
+  }
+
+  .section {
+    margin-bottom: 18px;
+  }
+
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: hsl(187, 74%, 32%);
+    border-bottom: 1.5px solid #e2e2e2;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  .summary-text {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #2f2f2f;
+  }
+
+  a {
+    white-space: nowrap;
+  }
+
+  .competencies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .competency-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    color: hsl(187, 74%, 28%);
+    background: hsl(187, 40%, 95%);
+    padding: 4px 10px;
+    border-radius: 3px;
+    border: 1px solid hsl(187, 40%, 88%);
+  }
+
+  .job {
+    margin-bottom: 14px;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+
+  .job-company {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .job-period {
+    font-size: 10.5px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  .job-role {
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+  }
+
+  .job-location {
+    font-size: 10px;
+    color: #888;
+  }
+
+  .job ul {
+    padding-left: 18px;
+    margin-top: 6px;
+  }
+
+  .job li {
+    font-size: 10.5px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 4px;
+  }
+
+  .job li strong {
+    font-weight: 600;
+  }
+
+  .project {
+    margin-bottom: 12px;
+  }
+
+  .project-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .project-badge {
+    font-size: 9px;
+    font-weight: 500;
+    color: hsl(187, 74%, 32%);
+    background: hsl(187, 40%, 95%);
+    padding: 1px 6px;
+    border-radius: 2px;
+    margin-left: 6px;
+  }
+
+  .project-desc {
+    font-size: 10.5px;
+    color: #444;
+    margin-top: 3px;
+    line-height: 1.55;
+  }
+
+  .project-tech {
+    font-size: 9.5px;
+    color: #888;
+    margin-top: 3px;
+  }
+
+  .edu-item {
+    margin-bottom: 8px;
+  }
+
+  .edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .edu-title {
+    font-weight: 600;
+    font-size: 11px;
+    color: #333;
+  }
+
+  .edu-org {
+    color: hsl(270, 70%, 45%);
+    font-weight: 500;
+  }
+
+  .edu-year {
+    font-size: 10px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  .cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+
+  .cert-title {
+    font-size: 10.5px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .cert-org {
+    color: hsl(270, 70%, 45%);
+  }
+
+  .cert-year {
+    font-size: 10px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .skill-item {
+    font-size: 10.5px;
+    color: #444;
+  }
+
+  .skill-category {
+    font-weight: 600;
+    color: #333;
+    font-size: 10.5px;
+  }
+
+  @media print {
+    body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      padding: 0;
+    }
+  }
+
+  .avoid-break,
+  .job,
+  .project,
+  .edu-item,
+  .cert-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header avoid-break">
+    <h1>Krishna Achyuth</h1>
+    <div class="header-gradient"></div>
+    <div class="contact-row">
+      <span>(361) 228-1825</span>
+      <span class="separator">|</span>
+      <span>kachyuth06@gmail.com</span>
+      <span class="separator">|</span>
+      <a href="https://linkedin.com/in/krishna-achyuth">linkedin.com/in/krishna-achyuth</a>
+      <span class="separator">|</span>
+      <a href="https://iamkach.github.io">iamkach.github.io</a>
+      <span class="separator">|</span>
+      <span>San Ramon, CA</span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section avoid-break">
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">Full-stack software engineer with 8+ years shipping production systems at scale. Expert in building agentic AI, LLM integration, and workflow automation systems using Claude and production frameworks. Proven track record at Capital One (10M+ customers) and Dell (global enterprise clients) delivering high-impact systems with rapid prototyping and iterative delivery. Skilled in Python, TypeScript, API design, OAuth integration, CI/CD pipelines, and GitHub workflows. Comfortable operating in ambiguous scope environments. Drives technical direction and delivers solutions fast.</div>
+  </div>
+
+  <!-- CORE COMPETENCIES -->
+  <div class="section">
+    <div class="section-title">Core Competencies</div>
+    <div class="competencies-grid">
+      <span class="competency-tag">Agentic AI</span>
+      <span class="competency-tag">LLM Integration</span>
+      <span class="competency-tag">Claude / Cursor</span>
+      <span class="competency-tag">Full-Stack Development</span>
+      <span class="competency-tag">Python</span>
+      <span class="competency-tag">TypeScript</span>
+      <span class="competency-tag">API Design</span>
+      <span class="competency-tag">Workflow Automation</span>
+      <span class="competency-tag">Rapid Prototyping</span>
+      <span class="competency-tag">Production Systems</span>
+      <span class="competency-tag">Distributed Systems</span>
+      <span class="competency-tag">CI/CD Pipelines</span>
+    </div>
+  </div>
+
+  <!-- WORK EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Work Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Capital One</span>
+        <span class="job-period">Sept 2023 – Present</span>
+      </div>
+      <div class="job-role">Senior Software Engineer — Plano, TX</div>
+      <ul>
+        <li>Designed and shipped <strong>AI-powered decision models using Claude and LLM integration</strong> to automate credit collections for 10M+ DFS customer accounts. Zero-downtime migration preserved existing offers and financial health metrics while reducing manual review workload by 40%.</li>
+        <li>Led <strong>agentic workflow automation</strong> initiative (Application Support Utility Service)—built Java/AWS SRE automation reducing manual operational tasks by 50% and cutting mean-time-to-resolution across incident response.</li>
+        <li>Architected <strong>Python-based workflow services</strong> for contract creation and payment enrollments, enabling automated processing for large customer cohorts via OAuth-secured API integrations.</li>
+        <li>Optimized async processing throughput by 30% via multi-threading, concurrency controls, and application-level caching for bulk request handling under production load.</li>
+        <li>Led team of 6 engineers in Low-Level Design sessions, driving Domain-Driven Design microservices aligned to business domains.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Dell Technologies</span>
+        <span class="job-period">Oct 2021 – Sept 2023</span>
+      </div>
+      <div class="job-role">Principal Software Engineer — Austin, TX</div>
+      <ul>
+        <li>Architected <strong>event-driven microservices</strong> using RabbitMQ, Kafka, and multi-threaded Java, improving data flow efficiency by 25% across enterprise clients.</li>
+        <li>Boosted global operational efficiency by 50% through re-architecture of legacy workflows and introduction of asynchronous processing pipelines with production-grade error handling.</li>
+        <li>Built seamless API integrations between business-critical enterprise systems via SAP middleware, improving cross-system data consistency and resilience by 25%.</li>
+        <li>Optimized PostgreSQL and Oracle database schemas supporting real-time data sync with SAP, reducing data inconsistencies by 15% during high-volume operations.</li>
+        <li>Elevated cloud infrastructure on PCF/CloudFoundry, strengthening distributed architecture reliability and enabling global-scale deployment.</li>
+        <li>Mentored 3+ junior engineers on microservices best practices, system design patterns, and production reliability.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Softqlud Infotech Solutions</span>
+        <span class="job-period">May 2017 – Oct 2020</span>
+      </div>
+      <div class="job-role">Associate Software Engineer — Hyderabad, India</div>
+      <ul>
+        <li>Led legacy-to-microservices migration for banking client using Java and Spring Boot, improving system performance by 25% and reducing critical downtime below 2%.</li>
+        <li>Implemented CI/CD pipelines with Jenkins and GitHub, cutting deployment times by 30% and improving cross-team release collaboration by 15%.</li>
+        <li>Applied Test-Driven Development across migration workstreams, significantly reducing post-release defects and accelerating QA cycles.</li>
+        <li>Designed and tuned database schemas for core banking systems, improving data retrieval performance by 20% and eliminating high-volume bottlenecks.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section avoid-break">
+    <div class="section-title">Projects</div>
+
+    <div class="project">
+      <span class="project-title">Agentic AI Credit Decision System</span>
+      <span class="project-badge">Capital One</span>
+      <div class="project-desc">Built production LLM integration using Claude to power AI-assisted decision models for delinquent account management. Iterated on rules with customer data feedback. Shipped zero-downtime to 10M accounts, reducing manual review time by 40% while maintaining accuracy.</div>
+      <div class="project-tech">Claude integration, LLM decision models, production ML systems, zero-downtime deployment, Python backend</div>
+    </div>
+
+    <div class="project">
+      <span class="project-title">Workflow Automation & Orchestration Platform</span>
+      <span class="project-badge">Capital One</span>
+      <div class="project-desc">Designed Python-based service for contract creation and payment enrollment automation. Built full-stack solution with React frontend UI, integrated OAuth-secured payment APIs, and shipped in 8 weeks. Automated 70% of enrollment workflows, reducing customer setup time from 2 hours to 15 minutes.</div>
+      <div class="project-tech">Python, React, TypeScript, API design, OAuth integration, workflow orchestration</div>
+    </div>
+
+    <div class="project">
+      <span class="project-title">Event-Driven Architecture Migration</span>
+      <span class="project-badge">Dell Technologies</span>
+      <div class="project-desc">Architected migration of 50+ legacy workflows to event-driven async patterns using Kafka and RabbitMQ. Built comprehensive error handling, dead-letter queue management, and production observability. Achieved 25% response time improvement and 50% throughput increase.</div>
+      <div class="project-tech">Kafka, RabbitMQ, asynchronous processing, distributed systems, Java, production reliability</div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section avoid-break">
+    <div class="section-title">Education</div>
+
+    <div class="edu-item">
+      <div class="edu-header">
+        <span><span class="edu-title">M.S. Computer Science</span>, <span class="edu-org">Texas A&M University – Kingsville</span></span>
+        <span class="edu-year">2021–2022</span>
+      </div>
+    </div>
+
+    <div class="edu-item">
+      <div class="edu-header">
+        <span><span class="edu-title">B.Tech Computer Science Engineering</span>, <span class="edu-org">Jawaharlal Nehru Technological University</span></span>
+        <span class="edu-year">2013–2017</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section avoid-break">
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <div><span class="skill-category">Languages & Frameworks:</span> Java, Python, JavaScript, TypeScript, Spring Boot, React, Angular</div>
+      <div><span class="skill-category">AI & ML:</span> Claude Integration, LLM Workflows, Generative AI, Decision Models, Agentic AI Systems</div>
+      <div><span class="skill-category">Cloud & DevOps:</span> AWS (Lambda, S3, SQS, EC2, DynamoDB), CloudFoundry, Docker, Kubernetes, CI/CD, GitHub Actions</div>
+      <div><span class="skill-category">Messaging & Integration:</span> Kafka, RabbitMQ, API Design, Webhooks, OAuth2, JWT, SAP Middleware, API Gateway</div>
+      <div><span class="skill-category">Databases:</span> PostgreSQL, MySQL, MongoDB, Oracle, NoSQL</div>
+      <div><span class="skill-category">Tools & Practices:</span> Git, GitHub, GitLab, Jenkins, Test-Driven Development, Agile, Domain-Driven Design, Rapid Prototyping</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

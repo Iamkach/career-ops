@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Achyuth — CV</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin-ext.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin-ext.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #ffffff;
+    padding: 0;
+    margin: 0;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 2px 0;
+  }
+
+  /* === HEADER === */
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a2e;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+    line-height: 1.1;
+  }
+
+  .header-gradient {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187, 74%, 32%), hsl(270, 70%, 45%));
+    border-radius: 1px;
+    margin-bottom: 10px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: #555;
+  }
+
+  .contact-row a {
+    color: #555;
+    text-decoration: none;
+  }
+
+  .contact-row .separator {
+    color: #ccc;
+  }
+
+  /* === SECTIONS === */
+  .section {
+    margin-bottom: 18px;
+  }
+
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: hsl(187, 74%, 32%);
+    border-bottom: 1.5px solid #e2e2e2;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  /* === PROFESSIONAL SUMMARY === */
+  .summary-text {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #2f2f2f;
+  }
+
+  /* Links must never break across lines */
+  a {
+    white-space: nowrap;
+  }
+
+  /* === CORE COMPETENCIES === */
+  .competencies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .competency-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    color: hsl(187, 74%, 28%);
+    background: hsl(187, 40%, 95%);
+    padding: 4px 10px;
+    border-radius: 3px;
+    border: 1px solid hsl(187, 40%, 88%);
+  }
+
+  /* === WORK EXPERIENCE === */
+  .job {
+    margin-bottom: 14px;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+
+  .job-company {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .job-period {
+    font-size: 10.5px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  .job-role {
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+  }
+
+  .job-location {
+    font-size: 10px;
+    color: #888;
+  }
+
+  .job ul {
+    padding-left: 18px;
+    margin-top: 6px;
+  }
+
+  .job li {
+    font-size: 10.5px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 4px;
+  }
+
+  .job li strong {
+    font-weight: 600;
+  }
+
+  /* === PROJECTS === */
+  .project {
+    margin-bottom: 12px;
+  }
+
+  .project-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+
+  .project-badge {
+    font-size: 9px;
+    font-weight: 500;
+    color: hsl(187, 74%, 32%);
+    background: hsl(187, 40%, 95%);
+    padding: 1px 6px;
+    border-radius: 2px;
+    margin-left: 6px;
+  }
+
+  .project-desc {
+    font-size: 10.5px;
+    color: #444;
+    margin-top: 3px;
+    line-height: 1.55;
+  }
+
+  .project-tech {
+    font-size: 9.5px;
+    color: #888;
+    margin-top: 3px;
+  }
+
+  /* === EDUCATION === */
+  .edu-item {
+    margin-bottom: 8px;
+  }
+
+  .edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .edu-title {
+    font-weight: 600;
+    font-size: 11px;
+    color: #333;
+  }
+
+  .edu-org {
+    color: hsl(270, 70%, 45%);
+    font-weight: 500;
+  }
+
+  .edu-year {
+    font-size: 10px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  .edu-desc {
+    font-size: 10px;
+    color: #666;
+    margin-top: 2px;
+    line-height: 1.5;
+  }
+
+  /* === CERTIFICATIONS === */
+  .cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+
+  .cert-title {
+    font-size: 10.5px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .cert-org {
+    color: hsl(270, 70%, 45%);
+  }
+
+  .cert-year {
+    font-size: 10px;
+    color: #777;
+    white-space: nowrap;
+  }
+
+  /* === SKILLS === */
+  .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .skill-item {
+    font-size: 10.5px;
+    color: #444;
+  }
+
+  .skill-category {
+    font-weight: 600;
+    color: #333;
+    font-size: 10.5px;
+  }
+
+  /* === PRINT === */
+  @media print {
+    body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      padding: 0;
+    }
+  }
+
+  /* === PAGE BREAK CONTROL === */
+  .avoid-break,
+  .job,
+  .project,
+  .edu-item,
+  .cert-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header avoid-break">
+    <h1>Krishna Achyuth</h1>
+    <div class="header-gradient"></div>
+    <div class="contact-row">
+      <span>+1-361-228-1825</span>
+      <span class="separator">|</span>
+      <span>kachyuth06@gmail.com</span>
+      <span class="separator">|</span>
+      <a href="https://linkedin.com/in/krishna-achyuth">linkedin.com/in/krishna-achyuth</a>
+      <span class="separator">|</span>
+      <a href="https://iamkach.github.io">iamkach.github.io</a>
+      <span class="separator">|</span>
+      <span>San Ramon, CA</span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section avoid-break">
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">Senior backend engineer with 8 years designing and shipping scalable distributed systems handling millions of transactions. Expertise in high-throughput APIs, event-driven architecture, database optimization, and DevOps automation. Recently integrated LLM capabilities into production systems. Passionate about code quality, system reliability, and mentoring teams. Skilled in Node.js ecosystem, microservices patterns, cloud infrastructure, and performance optimization. Ready to architect the next generation of Zencastr's podcast infrastructure.</div>
+  </div>
+
+  <!-- CORE COMPETENCIES -->
+  <div class="section">
+    <div class="section-title">Core Competencies</div>
+    <div class="competencies-grid">
+      <span class="competency-tag">Scalable Systems</span>
+      <span class="competency-tag">High-Throughput APIs</span>
+      <span class="competency-tag">Event-Driven Architecture</span>
+      <span class="competency-tag">Microservices</span>
+      <span class="competency-tag">Database Optimization</span>
+      <span class="competency-tag">DevOps / CI-CD</span>
+      <span class="competency-tag">Distributed Systems</span>
+      <span class="competency-tag">Performance Tuning</span>
+    </div>
+  </div>
+
+  <!-- WORK EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Work Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Capital One</span>
+        <span class="job-period">2025–Present</span>
+      </div>
+      <div class="job-role">Senior Software Engineer / Card Tech</div>
+      <div class="job-location">McLean, VA</div>
+      <ul>
+        <li>Architected and shipped <strong>Build A Plan</strong> feature: data-driven payment recovery solution using scalable microservices handling millions of transactions with sub-100ms latency requirements.</li>
+        <li>Designed multi-database strategy (relational + cache layers + archive) optimizing for peak loads of 10K transactions/second while maintaining strict compliance rules.</li>
+        <li>Improved system availability 30%, reduced manual operations 40% through infrastructure refactoring and automated deployment pipelines.</li>
+        <li>Mentored engineers on cloud-native patterns, code quality, and security best practices in highly regulated AWS environments.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Capital One</span>
+        <span class="job-period">2023–2024</span>
+      </div>
+      <div class="job-role">Software Engineer / FS Tech</div>
+      <div class="job-location">McLean, VA</div>
+      <ul>
+        <li>Led end-to-end development of full-stack reliability platforms within Manage Risk Identification organization.</li>
+        <li>Delivered scalable middleware, automated runbooks, and resilience frameworks handling financial transaction throughput.</li>
+        <li>Strengthened cross-business data access controls using DevOps best practices in AWS.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Dell Technologies</span>
+        <span class="job-period">2021–2023</span>
+      </div>
+      <div class="job-role">Software Engineer / Global Middleware Servicing</div>
+      <div class="job-location">Austin, TX</div>
+      <ul>
+        <li>Built event-driven, asynchronous microservices-based middleware layer leveraging Kafka, RabbitMQ, and REST/SOAP APIs.</li>
+        <li>Unified SAP, global warehouses, and business applications into cohesive ecosystem handling high-volume message processing.</li>
+        <li>Improved system reliability and efficiency by 50% through architecture-focused optimization and automated deployment.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Softqlud Infotech Solutions</span>
+        <span class="job-period">2017–2020</span>
+      </div>
+      <div class="job-role">Associate Software Engineer</div>
+      <div class="job-location">Hyderabad, India</div>
+      <ul>
+        <li>Led migration of legacy systems to cloud-based microservices architecture using Java and Spring Boot.</li>
+        <li>Built CI/CD pipelines with Jenkins and GitHub to automate deployments, reducing deployment time from 2 hours to 15 minutes.</li>
+        <li>Achieved 30% efficiency gains and 2% downtime during migration through careful planning and automated testing.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section avoid-break">
+    <div class="section-title">Projects</div>
+
+    <div class="project">
+      <div><span class="project-title">LLM Integration in Production Systems</span><span class="project-badge">Capital One</span></div>
+      <div class="project-desc">Designed and shipped LLM capabilities into production systems. Learned prompt engineering, fine-tuning, and vector databases. Demonstrated ability to adopt new tech stacks rapidly while maintaining production reliability.</div>
+      <div class="project-tech">Python, LLMs, Prompt Engineering, Vector DBs, Production Systems</div>
+    </div>
+
+    <div class="project">
+      <div><span class="project-title">Build A Plan — Payment Recovery Platform</span><span class="project-badge">Capital One</span></div>
+      <div class="project-desc">Architected scalable payment recovery system for customers in financial hardship. Designed three-tier database strategy optimizing for low-latency API responses (sub-100ms) while processing millions of transactions.</div>
+      <div class="project-tech">Java, Spring Boot, Microservices, Redis, PostgreSQL, AWS, Event-Driven Architecture</div>
+    </div>
+
+    <div class="project">
+      <div><span class="project-title">Reliability & Automation Platform</span><span class="project-badge">Capital One</span></div>
+      <div class="project-desc">Built automated runbooks and resilience frameworks reducing manual operations by 40%. Implemented monitoring, alerting, and incident response automation.</div>
+      <div class="project-tech">Java, AWS, Kubernetes, Automation, Runbooks, Incident Response</div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section avoid-break">
+    <div class="section-title">Education</div>
+    <div class="edu-item">
+      <div class="edu-header">
+        <span><span class="edu-title">MS Computer Science</span>, <span class="edu-org">Texas A&M University</span></span>
+        <span class="edu-year">2021–2022</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section avoid-break">
+    <div class="section-title">Certifications</div>
+    <div class="cert-item">
+      <span><span class="cert-title">AWS Certified Solutions Architect – Associate</span></span>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section avoid-break">
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <div class="skill-item"><span class="skill-category">Languages & Core:</span> Java, Spring Boot, Microservices, Distributed Systems, Event-Driven Architecture, LLM Integration</div>
+      <div class="skill-item"><span class="skill-category">Event & API:</span> Kafka, RabbitMQ, REST/SOAP, Async Processing, API Design</div>
+      <div class="skill-item"><span class="skill-category">Cloud & DevOps:</span> AWS, CI/CD, Jenkins, GitHub, Kubernetes, Automation</div>
+      <div class="skill-item"><span class="skill-category">Database & Performance:</span> PostgreSQL, Redis, Multi-Database Architecture, Query Optimization, Caching, Throughput Tuning</div>
+      <div class="skill-item"><span class="skill-category">Frontend:</span> Angular, Progressive Web Applications (PWAs), Electron</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
